@@ -1,6 +1,6 @@
 
 1 Failed download:
-['AMANAH.BK']: OperationalError('database is locked')
+['ALUCON.BK']: OperationalError('database is locked')
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: BLISS.BK"}}}
 $BLISS.BK: possibly delisted; no timezone found
 
@@ -12,21 +12,21 @@ $GSTEEL.BK: possibly delisted; no timezone found
 1 Failed download:
 ['GSTEEL.BK']: possibly delisted; no timezone found
 downloaded 688
-tech: 157 stocks, with breakout/bounce 94
-SCB น่าสนใจ 3.5
-KTB น่าสนใจ 4.0
-TISCO น่าสนใจ 3.5
+tech: 156 stocks, with breakout/bounce 65
+SCB น่าสนใจ 2.5
+TISCO น่าสนใจ 2.5
+SPRC น่าสนใจ 3.0
+KBANK รอจังหวะ 0.5
 TU ระวัง -1.5
-KBANK น่าสนใจ 3.5
 BCP รอจังหวะ 2.5
-TLI รอจังหวะ 1.0
-PTT รอจังหวะ 2.5
-KKP รอจังหวะ 3.5
-PTTEP รอจังหวะ 1.0
-SPRC รอจังหวะ 1.0
-TTB รอจังหวะ 1.5
-AMATA รอจังหวะ 3.5
-BBL ระวัง 0.0
+RCL รอจังหวะ 2.5
+PTTEP ระวัง 0.0
 GULF รอจังหวะ 1.0
+AMATA รอจังหวะ 3.5
+STA ระวัง -1.0
+KTC รอจังหวะ 2.5
+EGCO ระวัง 0.0
+WHA รอจังหวะ 1.0
+RATCH รอจังหวะ 2.0
 screener: วิเคราะห์ 60 ตัว ผ่านเกณฑ์ 5 ตัว
-เจาะลึก 15 ตัว runtime 92 s
+เจาะลึก 15 ตัว runtime 76 s
