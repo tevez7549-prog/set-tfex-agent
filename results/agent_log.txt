@@ -8,22 +8,18 @@ $GSTEEL.BK: possibly delisted; no timezone found
 
 1 Failed download:
 ['GSTEEL.BK']: possibly delisted; no timezone found
-downloaded 689
-tech: 156 stocks, with breakout/bounce 60
+downloaded 688
+tech: 156 stocks, with breakout/bounce 38
 SCB น่าสนใจ 2.5
 KTB รอจังหวะ 1.0
 TISCO น่าสนใจ 2.5
 KBANK รอจังหวะ 0.5
-TU ระวัง -1.5
-KKP รอจังหวะ 3.5
-TIDLOR รอจังหวะ 2.5
+TU ระวัง -0.5
 PTTEP รอจังหวะ 1.0
 TTB รอจังหวะ 1.5
-BBL ระวัง 0.0
-STA ระวัง -1.0
-GULF รอจังหวะ 1.0
 AMATA รอจังหวะ 2.5
-KTC รอจังหวะ 2.5
-EGCO ระวัง 0.0
+GULF รอจังหวะ 1.0
+WHA รอจังหวะ 1.0
+TCAP รอจังหวะ 2.5
 screener: วิเคราะห์ 60 ตัว ผ่านเกณฑ์ 5 ตัว
-เจาะลึก 15 ตัว runtime 61 s
+เจาะลึก 11 ตัว runtime 60 s
