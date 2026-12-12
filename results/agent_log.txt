@@ -1,3 +1,6 @@
+
+1 Failed download:
+['3BBIF.BK']: OperationalError('database is locked')
 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: BLISS.BK"}}}
 $BLISS.BK: possibly delisted; no timezone found
 
@@ -8,16 +11,12 @@ $GSTEEL.BK: possibly delisted; no timezone found
 
 1 Failed download:
 ['GSTEEL.BK']: possibly delisted; no timezone found
-downloaded 689
-tech: 155 stocks, with breakout/bounce 22
-KTB รอจังหวะ 1.0
-TISCO น่าสนใจ 2.5
-KBANK รอจังหวะ 0.5
+downloaded 688
+tech: 155 stocks, with breakout/bounce 26
 TU ระวัง -0.5
 PTTEP ระวัง 0.0
 TTB รอจังหวะ 1.5
-AMATA รอจังหวะ 3.5
+AMATA รอจังหวะ 2.5
 KTC รอจังหวะ 2.5
-TIDLOR รอจังหวะ 2.5
-screener: วิเคราะห์ 60 ตัว ผ่านเกณฑ์ 4 ตัว
-เจาะลึก 9 ตัว runtime 86 s
+screener: วิเคราะห์ 60 ตัว ผ่านเกณฑ์ 1 ตัว
+เจาะลึก 5 ตัว runtime 56 s
