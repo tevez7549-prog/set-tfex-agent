@@ -1,29 +1,27 @@
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: BLISS.BK"}}}
 $BLISS.BK: possibly delisted; no timezone found
 
 1 Failed download:
 ['BLISS.BK']: possibly delisted; no timezone found
-HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: GSTEEL.BK"}}}
 $GSTEEL.BK: possibly delisted; no timezone found
 
 1 Failed download:
 ['GSTEEL.BK']: possibly delisted; no timezone found
 downloaded 688
-tech: 156 stocks, with breakout/bounce 51
-TU รอจังหวะ 0.5
-TLI รอจังหวะ 1.0
-PTT รอจังหวะ 2.5
+tech: 156 stocks, with breakout/bounce 56
+TU ระวัง -0.5
+BCP รอจังหวะ 2.5
 SCB รอจังหวะ 1.5
+PTT รอจังหวะ 2.5
 PTTEP ระวัง 0.0
 SPRC รอจังหวะ 1.0
 TISCO รอจังหวะ 1.5
 KBANK รอจังหวะ 2.5
 BBL ระวัง 0.0
+GULF รอจังหวะ 1.0
+STA ระวัง -1.0
 AMATA รอจังหวะ 2.5
+WHA รอจังหวะ 1.0
 TCAP รอจังหวะ 2.5
 CPAXT ระวัง -4.0
-TOP รอจังหวะ 1.5
-RATCH รอจังหวะ 2.0
-TIDLOR รอจังหวะ 2.5
 screener: วิเคราะห์ 60 ตัว ผ่านเกณฑ์ 1 ตัว
-เจาะลึก 15 ตัว runtime 84 s
+เจาะลึก 15 ตัว runtime 85 s
