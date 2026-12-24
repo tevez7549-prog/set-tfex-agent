@@ -1,6 +1,3 @@
-
-1 Failed download:
-['AP.BK']: OperationalError('database is locked')
 $BLISS.BK: possibly delisted; no timezone found
 
 1 Failed download:
@@ -9,22 +6,22 @@ $GSTEEL.BK: possibly delisted; no timezone found
 
 1 Failed download:
 ['GSTEEL.BK']: possibly delisted; no timezone found
-downloaded 687
-tech: 156 stocks, with breakout/bounce 69
+downloaded 688
+tech: 158 stocks, with breakout/bounce 44
 SCB น่าสนใจ 3.5
 KTB รอจังหวะ 1.0
-TISCO น่าสนใจ 3.5
-RCL น่าสนใจ 4.5
+RCL รอจังหวะ 1.5
 KBANK น่าสนใจ 3.5
 BBL รอจังหวะ 2.0
 TU ระวัง -0.5
+BCP รอจังหวะ 3.5
 PTT รอจังหวะ 2.5
 PTTEP รอจังหวะ 1.0
 SPRC รอจังหวะ 1.0
+TISCO รอจังหวะ 1.5
 HMPRO รอจังหวะ 1.0
 TTB รอจังหวะ 1.5
 GULF รอจังหวะ 1.0
-STA ระวัง -1.0
-AMATA รอจังหวะ 2.5
-screener: วิเคราะห์ 60 ตัว ผ่านเกณฑ์ 7 ตัว
-เจาะลึก 15 ตัว runtime 86 s
+OR รอจังหวะ 1.5
+screener: วิเคราะห์ 60 ตัว ผ่านเกณฑ์ 6 ตัว
+เจาะลึก 15 ตัว runtime 114 s
